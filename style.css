@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: hsl(233, 47%, 7%);
+  font-size: 18px;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.container {
+  width: 375px;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: hsl(244, 37%, 16%);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container picture {
+  width: 100%;
+  display: block;
+  background-color: hsl(277, 64%, 61%);
+}
+
+.container picture img {
+  width: 100%;
+  height: auto;
+  display: block;
+  opacity: 0.5;
+  object-fit: cover;
+}
+
+.motto,
+.info {
+  margin: 15px;
+  text-align: center;
+}
+
+.motto h1 {
+  font-size: 1.4rem;
+  line-height: 1.3em;
+  text-align: center;
+}
+
+.motto h1 span {
+  color: hsl(277, 64%, 61%);
+}
+
+.info p {
+  color: hsla(0, 0%, 100%, 0.7);
+  line-height: 1.5em;
+  font-size: 0.8em;
+  text-align: center;
+}
+
+.statistics {
+  text-align: center;
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.stat-item h2 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+.stat-item p {
+  font-size: 0.9rem;
+  color: hsla(0, 0%, 100%, 0.7);
+}
+
+.attribution {
+  margin-top: 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.attribution a {
+  color: lightblue;
+  text-decoration: none;
+}
+
+.attribution a:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+@media (min-width: 1440px) {
+  body {
+    padding: 30px;
+  }
+
+  .container img {
+    height: 600px;
+    opacity: 0.7;
+  }
+
+  .container {
+    width: 745px;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-areas: "content image";
+    border-radius: 10px;
+  }
+
+  .container main {
+    grid-area: content;
+    padding: 25px;
+  }
+
+  .statistics {
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 20px;
+  }
+
+  .motto h1 {
+    font-size: 1.4rem;
+    text-align: left;
+  }
+
+  .motto,
+  .info p,
+  .info {
+    margin: 15px;
+    text-align: left;
+  }
+
+  .stat-item h2 {
+    font-size: 0.9rem;
+    text-align: left;
+  }
+
+  .stat-item p {
+    font-size: 0.8rem;
+  }
+}
